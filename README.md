@@ -155,22 +155,6 @@ Outliers are examined carefully to determine whether they represent genuine obse
 
 ---
 
-## 📈 Key Analysis Questions
-
-The following questions are considered during the analysis:
-
-1. What is the overall structure of the dataset?
-2. Which variables are numerical and categorical?
-3. Are there any missing values?
-4. Are there duplicate records?
-5. What are the major trends in the dataset?
-6. Which variables have the strongest relationships?
-7. Are there any unusual or extreme values?
-8. What patterns can be observed from the visualizations?
-9. Are there any data-quality issues?
-10. What useful insights can be obtained from the dataset?
-
----
 
 ## 📊 Visualizations
 
